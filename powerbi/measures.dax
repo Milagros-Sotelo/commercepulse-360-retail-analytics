@@ -1,0 +1,13 @@
+Net Revenue := SUM(fact_orders[net_revenue])
+Gross Margin := SUM(fact_orders[gross_margin])
+Gross Margin Percentage := DIVIDE([Gross Margin], [Net Revenue])
+Average Order Value := DIVIDE([Net Revenue], DISTINCTCOUNT(fact_orders[order_id]))
+Conversion Rate := DIVIDE(CALCULATE(DISTINCTCOUNT(fact_digital_events[session_id]), fact_digital_events[event_type] = "purchase"), CALCULATE(DISTINCTCOUNT(fact_digital_events[session_id]), fact_digital_events[event_type] = "product_view"))
+Repeat Purchase Rate := DIVIDE(COUNTROWS(FILTER(SUMMARIZE(fact_orders, fact_orders[customer_id], "Orders", DISTINCTCOUNT(fact_orders[order_id])), [Orders] >= 2)), DISTINCTCOUNT(fact_orders[customer_id]))
+Retention Rate := DIVIDE([Retained Customers], [Cohort Customers])
+Return Rate := DIVIDE(CALCULATE(COUNTROWS(fact_order_items), fact_order_items[returned] = TRUE()), COUNTROWS(fact_order_items))
+ROAS := DIVIDE([Net Revenue], SUM(fact_campaign_performance[spend]))
+CAC := DIVIDE(SUM(fact_campaign_performance[spend]), DISTINCTCOUNT(fact_orders[customer_id]))
+Customer Lifetime Value := DIVIDE([Net Revenue], DISTINCTCOUNT(fact_orders[customer_id]))
+Stockout Rate := DIVIDE(CALCULATE(COUNTROWS(fact_inventory), fact_inventory[on_hand_units] = 0), COUNTROWS(fact_inventory))
+

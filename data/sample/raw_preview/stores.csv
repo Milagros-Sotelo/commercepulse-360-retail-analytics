@@ -1,0 +1,21 @@
+store_id,store_name,country,store_type
+1,Luma Hub 001,AR,dark_store
+2,Luma Hub 002,AR,dark_store
+3,Luma Hub 003,AR,store
+4,Luma Hub 004,AR,store
+5,Luma Hub 005,AR,store
+6,Luma Hub 006,MX,fulfillment_center
+7,Luma Hub 007,AR,fulfillment_center
+8,Luma Hub 008,AR,store
+9,Luma Hub 009,MX,fulfillment_center
+10,Luma Hub 010,AR,fulfillment_center
+11,Luma Hub 011,AR,dark_store
+12,Luma Hub 012,MX,store
+13,Luma Hub 013,CL,store
+14,Luma Hub 014,AR,store
+15,Luma Hub 015,AR,store
+16,Luma Hub 016,MX,store
+17,Luma Hub 017,AR,store
+18,Luma Hub 018,MX,fulfillment_center
+19,Luma Hub 019,AR,store
+20,Luma Hub 020,AR,fulfillment_center

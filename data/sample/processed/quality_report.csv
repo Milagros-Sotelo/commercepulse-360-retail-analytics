@@ -1,0 +1,6 @@
+check,value,status
+input_rows,90720,info
+technical_duplicates,720,documented
+rejected_rows,360,documented
+clean_rows,89640,passed
+event_id_unique,1,passed

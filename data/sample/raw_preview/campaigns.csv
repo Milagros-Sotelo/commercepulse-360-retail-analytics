@@ -1,0 +1,19 @@
+campaign_id,campaign_name,source,objective
+1,Campaign 001,meta,acquisition
+2,Campaign 002,email,conversion
+3,Campaign 003,retail_media,acquisition
+4,Campaign 004,google,conversion
+5,Campaign 005,retail_media,conversion
+6,Campaign 006,retail_media,acquisition
+7,Campaign 007,email,conversion
+8,Campaign 008,retail_media,acquisition
+9,Campaign 009,email,acquisition
+10,Campaign 010,meta,conversion
+11,Campaign 011,meta,retention
+12,Campaign 012,email,conversion
+13,Campaign 013,retail_media,acquisition
+14,Campaign 014,meta,acquisition
+15,Campaign 015,affiliate,acquisition
+16,Campaign 016,retail_media,conversion
+17,Campaign 017,google,acquisition
+18,Campaign 018,email,acquisition

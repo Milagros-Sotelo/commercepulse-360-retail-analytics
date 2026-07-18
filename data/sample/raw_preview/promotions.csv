@@ -1,0 +1,9 @@
+promotion_id,promotion_name,discount_rate
+1,Welcome 10,0.1
+2,Bundle Home,0.12
+3,Free Shipping,0.06
+4,Weekend 15,0.15
+5,App Exclusive,0.08
+6,Clearance,0.25
+7,Loyalty,0.07
+8,None,0.0

@@ -1,0 +1,5 @@
+experiment_id,experiment_name,absolute_lift,relative_lift,p_value,ci_low,ci_high,srm_p_value,statistically_significant,commercially_relevant,guardrail_ok,recommendation
+1,Product Page,-0.002320928371348535,-0.0249194414607948,0.8575261089255619,-0.027654288330992538,0.023012431588295468,0.37109336952269756,False,False,True,Continue the experiment or redesign it; evidence is not decision-ready
+2,Checkout Flow,0.002964743589743579,0.018362282878411844,0.8576737459066253,-0.029427762020837057,0.035357249200324216,0.07363827012030265,False,False,True,Continue the experiment or redesign it; evidence is not decision-ready
+3,Free Shipping,-0.008971033290099434,-0.0807392996108949,0.5156712217600505,-0.03604601528172591,0.018103948701527036,0.2104977000553374,False,False,True,Continue the experiment or redesign it; evidence is not decision-ready
+4,Recommendations,0.02664610658442633,0.354570858283433,0.035921176738997085,0.0017847282087643003,0.05150748496008836,0.9287300745648026,True,True,True,Consider a controlled rollout; monitor guardrails after launch

@@ -1,0 +1,5 @@
+experiment_id,experiment_name,primary_metric,guardrail_metric
+1,Product Page,conversion_rate,return_rate
+2,Checkout Flow,conversion_rate,return_rate
+3,Free Shipping,conversion_rate,return_rate
+4,Recommendations,conversion_rate,return_rate

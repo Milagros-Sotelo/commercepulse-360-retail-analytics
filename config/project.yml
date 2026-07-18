@@ -1,0 +1,25 @@
+project: CommercePulse 360
+company: Luma Home Market
+seed: 20260717
+currency: USD
+history_months: 24
+profiles:
+  sample:
+    customers: 4000
+    products: 180
+    orders: 12000
+    order_items: 36000
+    sessions: 30000
+    digital_events: 90000
+    campaigns: 18
+    stores: 20
+  full:
+    customers: 100000
+    products: 2000
+    orders: 500000
+    order_items: 1500000
+    sessions: 900000
+    digital_events: 3000000
+    campaigns: 150
+    stores: 200
+

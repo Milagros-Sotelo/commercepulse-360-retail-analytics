@@ -1,0 +1,29 @@
+{
+  "project": "CommercePulse 360",
+  "company": "Luma Home Market",
+  "profile": "sample",
+  "seed": 20260717,
+  "row_counts": {
+    "customers": 4000,
+    "products": 180,
+    "categories": 8,
+    "channels": 4,
+    "stores": 20,
+    "campaigns": 18,
+    "campaign_spend": 432,
+    "promotions": 8,
+    "orders": 12000,
+    "order_items": 36000,
+    "sessions": 30000,
+    "digital_events": 90720,
+    "payments": 11032,
+    "returns": 2679,
+    "inventory_snapshots": 86400,
+    "ab_experiments": 4,
+    "ab_assignments": 8000
+  },
+  "quality": {
+    "rejected_events": 360,
+    "duplicate_events": 720
+  }
+}
